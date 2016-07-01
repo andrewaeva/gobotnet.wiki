@@ -2,36 +2,60 @@
 
 #Api
 
-* /api/v1/register?whoami={{whoami output}}&uid=
 
-> Когда бот приходит в первый раз он регистрируется, при этом шлет информацию whoami и рандомно сгенерированный uid
+* /api/v1/register/:name/:information
 
-* /api/v1/get_command?token=
+> Когда бот приходит в первый раз он регистрируется
 
-> Если idle вернет execute_command, то бот идет получает команду
 
-* /api/v1/idle?token=
+Parameters 
+* name - уникальное имя зараженной машины
+* information - данные о машине в кодировке Base64 (вывод команд whoami, ipconfig)
 
-> Idle чекает то, что наш бот ещё жив (alive)
 
-* /api/v1/download?token=
-
-> Если idle вернет download, то бот идет на download, качает и дропает в %APPDATA%
-
-* /api/v1/upload?token=
-
-> Если idle вернет upload, то бот идет на upload и отдает файл
-
-* /api/v1/output_command?token=
-
-> Сюда бот возвращает результат команды, которую он получил в get_command
-
-* /api/v1/change_tunnel?token=&tunnel=
-
-> Возможность менять HTTP/DNS туннель
+***
 
 #Database
 
+```
+drop table if exists users;
+create table users(
+    uuid varchar(32) primary key ,
+    ip text ,
+    name text,
+    command text,
+    status boolean,
+    time datetime,
+    information text
+);
 
+drop table if exists output;
+create table output(
+    command_uuid varchar(32) primary key,
+    uuid varchar(32),
+    output text
+);
+
+drop table if exists screenshots;
+create table screenshots(
+    screen_uuid varchar(32) primary key,
+    uuid varchar(32),
+    screen text
+);
+
+drop table if exists download;
+create table download(
+    download_uuid varchar(32) primary key,
+    uuid varchar(32),
+    download_base64_data text
+);
+
+drop table if exists upload;
+create table upload(
+    upload_base64_data text,
+    uuid varchar (32),
+    foreign key(uuid) references users(uuid)
+);
+```
 #Frontend
 Способы закрепления
