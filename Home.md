@@ -96,7 +96,8 @@ Response
 * exec "CMD" - выполнить CMD и отправить результат на /api/v1/output_command/:uuid
 * download "FILE" - прочитать FILE и отправить его содержимое на /api/v1/download/:uuid
 * upload - скачать файл с /api/v1/upload/:uuid и записать на диск
-* screenshot - сделать скриншот и отправить на /api/v1/download/:uuid
+* screenshot - сделать скриншот и отправить на /api/v1/screenshot/:uuid
+* destroy - самоуничтожение
 
 #Database
 
