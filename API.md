@@ -1,5 +1,3 @@
-Документация
-
 #Api
 
 
@@ -98,6 +96,3 @@ Response
 * upload - скачать файл с /api/v1/upload/:uuid и записать на диск
 * screenshot - сделать скриншот и отправить на /api/v1/screenshot/:uuid
 * destroy - самоуничтожение
-
-#Frontend
-Способы закрепления
