@@ -54,6 +54,7 @@ Response
 Parameters 
 * uuid - уникальный токен для машины
 * data (POST) - файл в base64
+* file - название файла или директории
 
 Response
 * "status":"ok"
