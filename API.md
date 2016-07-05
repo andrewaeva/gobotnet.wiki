@@ -60,7 +60,7 @@ Response
 
 ***
 
-#### GET /api/v1/download/:uuid
+#### GET /api/v1/upload/:uuid
 
 > Загрузка файла на машину
 
