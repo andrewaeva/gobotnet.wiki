@@ -28,6 +28,7 @@ Parameters
 
 Response
 * "commmand":"команда"
+* "command_param": "base64 параметры"
 
 
 ***
