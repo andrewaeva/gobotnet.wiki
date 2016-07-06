@@ -75,7 +75,20 @@ Response
 
 ***
 
-#### POST /api/v1/output_command/:uuid
+#### GET /api/v1/upload/:uuid
+
+> Загрузка файла на машину
+
+
+Parameters 
+* uuid - уникальный токен для машины
+
+Response
+* "data":"файл в base64"
+
+***
+
+#### POST /api/v1/screenshot/:uuid
 
 > Результат выполнения команды на зараженной машине
 
