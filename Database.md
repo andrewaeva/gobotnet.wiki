@@ -7,6 +7,7 @@ create table users(
     ip text ,
     name text,
     command text,
+    command_param text,
     status boolean,
     time datetime,
     information text
