@@ -57,6 +57,14 @@ Response
 
 ***
 
+#### POST /api/v1/admin/deactivate_user/:uuid
+
+> "Обнуление" конкретной машины
+
+Response
+* "status":"ok"
+
+***
 
 #### GET /api/v1/admin/get_files/:uuid
 
