@@ -138,3 +138,4 @@ reg delete "HKCU\Software\AsocialFriend" /f
 reg delete "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /f /v asocialfriend
 ```
 
+Скрипт лежит в **client/utils/clear.bat**
