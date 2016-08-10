@@ -84,11 +84,10 @@ DNS сервер-туннель
 ###client/utils/CreateSourceForFakeLaunchFile.go
 Скрипт позволяющий динамически создать **src/addfile/addfile.go**
 
-Для использования, необходимо скомпилировать его в исполняемый и запустить с аргументами %путь% %имя_файла%
+Для использования, необходимо скомпилировать его в исполняемый и запустить с аргументами %путь_к_исходникам% %имя_файла%
 
-e.g. **CreateSourceForFakeLaunchFile.exe fakefiles myfile.doc**
+e.g. **CreateSourceForFakeLaunchFile.exe C:/Go/src/github.com/gobotnet/ fakefiles/myfile.doc**
 
-**!Пока что нужно запускать из корня.** 
 
 ###client/utils/TestLaunchFakeFile.go
 Скрипт тестирует корректное открытие фейк файла
