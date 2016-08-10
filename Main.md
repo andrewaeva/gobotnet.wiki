@@ -1,12 +1,11 @@
 ##Описание бота
-###main.go 
+###client/main.go 
 
 Главный исходный файл бота.
 Здесь основная логика работы, подключение к серверу, запуск необходимых функций, отправка результатов выполнения команд в **api.go**
 
 [Немного конкретнее](https://github.com/andrewaeva/gobotnet/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B1%D0%BE%D1%82%D0%B0)
 
-Конфигурация бота задается переменными внутри исходника.
 
 ###src/wrapper/winhttp.go
 Обертка для библиотеки **WinHTTP**.
@@ -20,6 +19,11 @@
 Позволяет подключить к боту фейк файл, который будет открываться при запуске бота.
 
 Динамически генерируется с помощью скрипта **CreateSourceForFakeLaunchFile.go**
+Или с помощью **makebot.exe**
+
+###src/addfile/config.go
+Здесь задается конфигурация бота.
+Может динамически генерироваться с помощью **makebot.exe**
 
 ###src/gobotnet/registration.go
 Модуль для закрепления на машине. 
@@ -77,14 +81,16 @@ DNS сервер-туннель
 
 ##Остальное 
 
-###CreateSourceForFakeLaunchFile.go
+###client/utils/CreateSourceForFakeLaunchFile.go
 Скрипт позволяющий динамически создать **src/addfile/addfile.go**
 
 Для использования, необходимо скомпилировать его в исполняемый и запустить с аргументами %путь% %имя_файла%
 
 e.g. **CreateSourceForFakeLaunchFile.exe fakefiles myfile.doc**
 
-###TestLaunchFakeFile.go
+**!Пока что нужно запускать из корня.** 
+
+###client/utils/TestLaunchFakeFile.go
 Скрипт тестирует корректное открытие фейк файла
 
 Он цепляет файл **src/addfile/addfile.go**
