@@ -58,13 +58,6 @@
 
 По дефолту висит на 80 порту 
 
-API для клиента и для админки описано в Wiki
-
-[Admin API] (https://github.com/andrewaeva/gobotnet/wiki/Admin-API)
-
-[Client API] (https://github.com/andrewaeva/gobotnet/wiki/API)
-
-
 ###/web/
 Интерфейс админки 
 
