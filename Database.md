@@ -17,6 +17,7 @@ drop table if exists output;
 create table output(
     command_uuid varchar(32) primary key,
     uuid varchar(32),
+    command text,
     output text
 );
 
@@ -31,13 +32,16 @@ drop table if exists download;
 create table download(
     download_uuid varchar(32) primary key,
     uuid varchar(32),
+    download_base64_filename text,
+    download_base64_pathfile text,
     download_base64_data text
 );
 
 drop table if exists upload;
 create table upload(
-    upload_base64_data text,
     uuid varchar (32),
+    upload_base64_filename text,
+    upload_base64_data text,
     foreign key(uuid) references users(uuid)
 );
 ```
